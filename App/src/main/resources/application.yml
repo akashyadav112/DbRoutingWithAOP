@@ -1,0 +1,39 @@
+sharding:
+
+  mappings:
+    "01": R1
+    "02": R2
+    "03": R3
+    "04": R4
+    "05": R1
+    "06": R2
+    "07": R3
+    "08": R4
+    "09": R1
+    "10": R2
+
+  datasources:
+
+    R1:
+      url: jdbc:mysql://localhost:3306/coreR1db
+      username: root
+      password: root@123
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    R2:
+      url: jdbc:mysql://localhost:3306/coreR2db
+      username: root
+      password: root@123
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    R3:
+      url: jdbc:mysql://localhost:3306/coreR3db
+      username: root
+      password: root@123
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    R4:
+      url: jdbc:mysql://localhost:3306/coreR4db
+      username: root
+      password: root@123
+      driver-class-name: com.mysql.cj.jdbc.Driver
